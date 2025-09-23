@@ -11,8 +11,8 @@ dependencies:
     sdk: flutter
   http: ^0.13.6  
   intl: ^0.18.1  
-  material_color_utilities: ^0.11.1  # <= versión compatible con tu Flutter
-
+  material_color_utilities: ^0.11.1  
+  
 dev_dependencies:
   flutter_test:
     sdk: flutter
